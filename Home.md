@@ -1,9 +1,9 @@
-In this widget the user can explore the worldwide news dataset according to its own search selected on the topic pages of the dedicated news dashboard.
+The [MIDAS Project](http://www.midasproject.eu/) proposed the development of a Public Health platform to integrate proprietary health data with open data from news, social media and MEDLINE. This decision-support platform enables a dynamic dashboard that the user can populate with the most appropriate widgets, having side-by-side data representation of many kinds. In this widget (released OSS in this repository) the user can explore the worldwide news dataset according to its own search selected on the topic pages of the dedicated news dashboard.
 
 The custom widget is composed of: 
-I.	a word cloud that represents the main topics of the listed news
-II.	a list of news titles and first lines that are linked to the original news source
-III.	the search choices where news are based on is in the “Media Monitoring” option of the dedicated news dashboard
+1.	a word cloud that represents the main topics of the listed news
+2.	a list of news titles and first lines that are linked to the original news source
+3.	the search choices where news are based on is in the “Media Monitoring” option of the dedicated news dashboard
 
 To use this widget the user must do as follows:
 
