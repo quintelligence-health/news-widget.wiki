@@ -35,3 +35,4 @@ To use this widget the user must do as follows:
 
 ![Screenshot of the News widget](https://github.com/joaopitacosta/images/blob/master/Newsw7.png)
 
+For more information on this service please contact joao.pitacosta@quintelligence.com.
