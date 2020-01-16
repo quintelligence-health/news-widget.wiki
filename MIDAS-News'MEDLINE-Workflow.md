@@ -7,3 +7,5 @@ The aim of the custom widgets (for News and MEDLINE) is to complement the propri
 ![Screenshot medline dashboard](https://github.com/joaopitacosta/images/blob/master/global2.png)
 
 For more information on this service please contact joao.pitacosta@quintelligence.com.
+
+Back to the [main menu](https://github.com/quintelligence-health/news-widget/wiki)
