@@ -2,7 +2,11 @@ The MIDAS news widget allows for an easy configuration to set up a new topic in 
 
 ![News Widget](https://github.com/joaopitacosta/images/blob/master/Newsw2.png)
 
-To add a new use source, users should:
+The first thing that needs to be done is to add a new topic page in the "News Monitoring" section of the MIDAS News Dashboard (external dashboard), and configure the search with the available filters and options. 
+
+![News Widget](https://github.com/joaopitacosta/images/blob/master/Newsw6.png)
+
+Then, to add the new data source, the administrator of the MIDAS platform should:
 1) open file scripts/quint/quint.js
 2) on line 461 write: "addOption('er-x', 'Name of the news source')" where "x" should be replaced by an appropriate number
 3) open file openva/src/main/java/fi/vtt/midas/controller/MidasController.java
