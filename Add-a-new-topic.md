@@ -1,6 +1,6 @@
 The MIDAS news widget allows for an easy configuration to set up a new topic in the news sources that the user can select from the dropdown menu. 
 
-[![News Widget](https://img.youtube.com/vi/wwKBPjxQwOY/0.jpg)]
+![News Widget](https://github.com/joaopitacosta/images/blob/master/Newsw2.png)
 
 To add a new use source, users should:
 1) open file scripts/quint/quint.js
