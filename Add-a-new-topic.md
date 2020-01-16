@@ -12,4 +12,6 @@ Then, to add the new data source, the administrator of the MIDAS platform should
 3) open file openva/src/main/java/fi/vtt/midas/controller/MidasController.java
 4) on line 90 write: ER_TOPIC_KEYS.put("er-x", "$ER_TOPIC_KEY"); where $ER_TOPIC_KEY should be replaced with an appropriate API key from EventRegistry
 
+For more information on this service please contact joao.pitacosta@quintelligence.com.
+
 Back to the [main menu](https://github.com/quintelligence-health/news-widget/wiki)
